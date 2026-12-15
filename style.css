@@ -54,18 +54,18 @@ body {
   text-shadow: 0 0 14px rgba(255, 255, 255, 0.2);
 }
 
-.page-date {
+.corner-date {
   position: fixed;
-  right: 24px;
-  bottom: 18px;
-  z-index: 50;
+  top: auto;
+  left: auto;
+  right: 16px;
+  bottom: 14px;
+  z-index: 9999;
   font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
   font-size: 12px;
   line-height: 1;
   color: #cccccc;
-  letter-spacing: 0.4px;
-  opacity: 0;
-  animation: fadeIn 1.4s ease forwards;
+  letter-spacing: 0.3px;
 }
 
 @keyframes fadeIn {
