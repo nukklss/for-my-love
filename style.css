@@ -54,14 +54,16 @@ body {
   text-shadow: 0 0 14px rgba(255, 255, 255, 0.2);
 }
 
-.date {
+.page-date {
   position: fixed;
-  right: 18px;
-  bottom: 14px;
+  right: 24px;
+  bottom: 18px;
+  z-index: 50;
   font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
   font-size: 12px;
+  line-height: 1;
   color: #cccccc;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.4px;
   opacity: 0;
   animation: fadeIn 1.4s ease forwards;
 }
